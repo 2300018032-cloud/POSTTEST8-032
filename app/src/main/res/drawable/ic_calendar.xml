@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Outline kalender -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeWidth="2"
+        android:strokeColor="#9CA3AF"
+        android:pathData="M3,5 L21,5 L21,21 L3,21 Z" />
+
+    <!-- Garis pemisah header kalender -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeWidth="2"
+        android:strokeColor="#9CA3AF"
+        android:pathData="M3,9 L21,9" />
+
+    <!-- Dua titik header (meniru ring binder kecil) -->
+    <path
+        android:fillColor="#9CA3AF"
+        android:pathData="M7,3.5 a1.5,1.5 0 1,1 0,3 a1.5,1.5 0 1,1 0,-3" />
+
+    <path
+        android:fillColor="#9CA3AF"
+        android:pathData="M17,3.5 a1.5,1.5 0 1,1 0,3 a1.5,1.5 0 1,1 0,-3" />
+</vector>
